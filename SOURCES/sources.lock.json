@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "mandoc-1.14.6.tar.gz",
+      "gost12": "65f7ad6bd7563df85e5b61edc332f1baf04bdb22c8f927685706a66ca1af2184",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "mandoc-1.14.6.tar.gz",
+      "remote_url": "https://mandoc.bsd.lv/snapshots/mandoc-1.14.6.tar.gz",
+      "sha256": "8bf0d570f01e70a6e124884088870cbed7537f36328d512909eb10cd53179d9c",
+      "size": 697150,
+      "token": "https://mandoc.bsd.lv/snapshots/mandoc-1.14.6.tar.gz",
+      "wanted": "mandoc-1.14.6.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "mandoc",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.14.6-1",
+    "name": "mandoc",
+    "release": "1",
+    "version": "1.14.6"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "mandoc.spec",
+    "gost12": "c2923ee4b03584287628c8e9466a31b004700bf85cf29cb7658b95f933d5ad11",
+    "preprocessed_sha256": "d4ee99a1326bb5fcd8a268a4bb77319a227234ed1ff48e20e22f77cc9cc9a2d6",
+    "sha256": "052dff630ac52b223135b985113cb9a05941f05a101f84154df3091b9fb051b1"
+  }
+}

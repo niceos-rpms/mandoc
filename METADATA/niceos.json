@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:mandoc:mandoc:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "perl",
+      "perl(IPC::Open3)",
+      "zlib-devel"
+    ],
+    "Obsoletes": [
+      "libmandoc <= 1.14.5-10"
+    ],
+    "Provides": [
+      "libmandoc = 1.14.6-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/mandoc@1.14.6-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "bacf3a5f48b0204b78f78954a832c4c53f68f35ebb06b0d04500ffe5f510c24a",
+  "metadata_format": 2,
+  "package_dir": "mandoc",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/mandoc.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "mandoc-1.14.6.tar.gz",
+        "gost12": "65f7ad6bd7563df85e5b61edc332f1baf04bdb22c8f927685706a66ca1af2184",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "mandoc-1.14.6.tar.gz",
+        "remote_url": "https://mandoc.bsd.lv/snapshots/mandoc-1.14.6.tar.gz",
+        "sha256": "8bf0d570f01e70a6e124884088870cbed7537f36328d512909eb10cd53179d9c",
+        "size": 697150,
+        "token": "https://mandoc.bsd.lv/snapshots/mandoc-1.14.6.tar.gz",
+        "wanted": "mandoc-1.14.6.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.14.6-1",
+    "gost12": "c2923ee4b03584287628c8e9466a31b004700bf85cf29cb7658b95f933d5ad11",
+    "license": "ISC AND BSD-2-Clause AND BSD-3-Clause",
+    "name_tag": "mandoc",
+    "preprocessed_sha256": "d4ee99a1326bb5fcd8a268a4bb77319a227234ed1ff48e20e22f77cc9cc9a2d6",
+    "release": "1",
+    "sha256": "052dff630ac52b223135b985113cb9a05941f05a101f84154df3091b9fb051b1",
+    "summary": "mandoc - a compiler for mdoc and man formats",
+    "url": "https://mandoc.bsd.lv/",
+    "version": "1.14.6"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "mandoc.bsd.lv"
+    ]
+  }
+}

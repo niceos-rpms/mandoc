@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://mandoc.bsd.lv/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC AND BSD-2-Clause AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "mandoc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mandoc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.14.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "052dff630ac52b223135b985113cb9a05941f05a101f84154df3091b9fb051b1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "bacf3a5f48b0204b78f78954a832c4c53f68f35ebb06b0d04500ffe5f510c24a"
+        }
+      ],
+      "purl": "pkg:rpm/mandoc@1.14.6-1",
+      "type": "library",
+      "version": "1.14.6-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8bf0d570f01e70a6e124884088870cbed7537f36328d512909eb10cd53179d9c"
+        }
+      ],
+      "name": "mandoc-1.14.6.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://mandoc.bsd.lv/snapshots/mandoc-1.14.6.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "mandoc-1.14.6.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://mandoc.bsd.lv/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC AND BSD-2-Clause AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "mandoc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mandoc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.14.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "052dff630ac52b223135b985113cb9a05941f05a101f84154df3091b9fb051b1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "bacf3a5f48b0204b78f78954a832c4c53f68f35ebb06b0d04500ffe5f510c24a"
+        }
+      ],
+      "purl": "pkg:rpm/mandoc@1.14.6-1",
+      "type": "library",
+      "version": "1.14.6-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
